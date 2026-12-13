@@ -1,14 +1,13 @@
 ### Hi, I'm Yuvraj Singh
 
-CS & Mathematics undergraduate in Bangalore (**Scaler School of Technology**, **IIT Madras B.S. Data Science**, **BITS Pilani B.Sc. Mathematics & Computing**) focused on **LLM Evaluation, Formal Reasoning Verification, Agentic SWE Sandboxes, RLHF Data Quality, and Applied ML**.
+CS & Mathematics undergraduate in Bangalore (**Scaler School of Technology**, **BITS Pilani B.Sc. Mathematics & Computing**) focused on **LLM Evaluation, Formal Reasoning Verification, Agentic SWE Sandboxes, and Applied ML**.
 
-- **Focus Areas:** Process Supervision (`SymPy` + Python `AST`), SWE-Bench Style Patch Evaluation, RLHF Preference & Bias Auditing, Hybrid RAG, Statistical Causal Inference, and Neural Autograd from Scratch
-- **Achievements:** 2x Winner across 7 AI/ML Hackathons | Java Systems (`codecrafters-shell-java`)
+- **Focus Areas:** Process Supervision (`SymPy` + Python `AST`), SWE-Bench Style Patch Evaluation, Hybrid RAG, Statistical Causal Inference, and Neural Autograd from Scratch
 - **Contact:** [LinkedIn](https://linkedin.com/in/yuvraj-singh-a3a382441/) · `yoimyuvraj@gmail.com`
 
 ---
 
-### Flagship AI Evaluation, Agents & RLHF Systems
+### Flagship AI Evaluation & Agentic Systems
 
 | Repository | Domain | Verified Benchmark Highlights |
 | :--- | :--- | :--- |
