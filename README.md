@@ -13,7 +13,6 @@ CS & Mathematics undergraduate in Bangalore (**Scaler School of Technology**, **
 | Repository | Domain | Verified Benchmark Highlights |
 | :--- | :--- | :--- |
 | [**`swe-patch-eval-sandbox`**](https://github.com/yuvraj25bcs10443-create/swe-patch-eval-sandbox) | Coding Agent Eval | `100%` verdict accuracy across `24` unified-diff patches (`F2P` / `P2P`, test-tampering & AST guardrails) |
-| [**`rlhf-dpo-preference-pipeline`**](https://github.com/yuvraj25bcs10443-create/rlhf-dpo-preference-pipeline) | RLHF & Data Quality | Bradley-Terry MLE + annotator position/length-bias filtering raised reward-model accuracy `+9.5%` (`78.5%` $\rightarrow$ `88.0%`) |
 | [**`math-proof-verifier`**](https://github.com/yuvraj25bcs10443-create/math-proof-verifier) | Symbolic Proof Eval | `1.0` F1 across `160` math/code traces; caught `40/40` right-answer, flawed-reasoning (`RFAR`) failures |
 | [**`llm-eval-harness`**](https://github.com/yuvraj25bcs10443-create/llm-eval-harness) | Rubric & Judge Eval | FastAPI + Scikit-learn harness across `4` models / `60` tasks (`0.9565` Cohen's $\kappa$, automated regression diffing) |
 | [**`hybrid-rag-reranker`**](https://github.com/yuvraj25bcs10443-create/hybrid-rag-reranker) | Retrieval & Groundedness | `BM25` + `SVD` + `RRF` + 5-fold CV reranker boosted `Precision@1` `+25.0%` and `MRR@5` `+15.61%` over dense-only |
